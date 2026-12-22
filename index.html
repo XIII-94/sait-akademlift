@@ -10,6 +10,67 @@
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:title" content="ООО «АкадемЛифт» — Лифты, эскалаторы и подъёмники в Екатеринбурге" />
   <meta property="og:description" content="Более 1 200 лифтов на обслуживании, 42 специалиста, круглосуточная диспетчерская 24/7. Обслуживание 20 марок лифтов в Екатеринбурге и Свердловской области." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%2312171A'/%3E%3Cpolygon points='24,52 38,38 45,45 31,59' fill='%233B6E50'/%3E%3Cpolygon points='14,50 40,24 47,31 47,86 37,76 37,41 21,57' fill='%23FFFFFF'/%3E%3Cpolygon points='53,14 63,24 63,59 79,43 86,50 60,76 53,69' fill='%23D9A74A'/%3E%3C/svg%3E" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "ООО «АкадемЛифт»",
+    "description": "Монтаж, техническое обслуживание, ремонт 24/7 и модернизация более 1 200 лифтов, эскалаторов и подъёмников в Екатеринбурге и Свердловской области.",
+    "foundingDate": "2017-10-04",
+    "taxID": "6658507016",
+    "email": "akademlift@mail.ru",
+    "telephone": "+7 (343) 227-10-11",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "620110",
+      "addressLocality": "Екатеринбург",
+      "addressRegion": "Свердловская область",
+      "streetAddress": "ул. Вильгельма де Геннина, д. 39, пом. 1",
+      "addressCountry": "RU"
+    },
+    "areaServed": "Екатеринбург и Свердловская область",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "08:00",
+        "closes": "15:45"
+      }
+    ],
+    "contactPoint": [
+      {
+        "@type": "ContactPoint",
+        "telephone": "+7-343-227-10-11",
+        "contactType": "emergency",
+        "areaServed": "RU",
+        "availableLanguage": "Russian",
+        "hoursAvailable": "Mo-Su 00:00-23:59"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+7-922-215-36-52",
+        "contactType": "emergency",
+        "areaServed": "RU",
+        "availableLanguage": "Russian",
+        "hoursAvailable": "Mo-Su 00:00-23:59"
+      },
+      {
+        "@type": "ContactPoint",
+        "telephone": "+7-343-382-23-66",
+        "contactType": "customer service",
+        "areaServed": "RU",
+        "availableLanguage": "Russian"
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -175,6 +236,30 @@
       to { opacity: 1; transform: translateY(0); }
     }
   
+    :focus-visible {
+      outline: 2px solid #D9A74A;
+      outline-offset: 2px;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 12px;
+      z-index: 100;
+      padding: 10px 16px;
+      border-radius: 8px;
+      background: #12171A;
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid #D9A74A;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      transition: top 0.15s ease;
+    }
+    .skip-link:focus {
+      top: 12px;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto !important; }
       .hero-bg-slide { transition: none !important; transform: none !important; }
@@ -183,6 +268,7 @@
   </style>
 </head>
 <body class="antialiased selection:bg-brand-700 selection:text-white">
+  <a href="#top" class="skip-link">Перейти к содержимому</a>
 
   <!-- Hidden file input for live photo replacement -->
 
@@ -1382,6 +1468,17 @@
               <div>
                 <div class="text-xs text-gray-400">Адрес офиса</div>
                 <div class="text-sm font-semibold text-white mt-0.5">620110, г. Екатеринбург, ул. Вильгельма де Геннина, д. 39, пом. 1</div>
+                <div class="flex flex-wrap items-center gap-3 mt-2 text-xs">
+                  <a href="https://yandex.ru/maps/?text=%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%2C%20%D1%83%D0%BB.%20%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC%D0%B0%20%D0%B4%D0%B5%20%D0%93%D0%B5%D0%BD%D0%BD%D0%B8%D0%BD%D0%B0%2C%2039" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-brass-300 hover:text-brass-200 underline underline-offset-4 transition">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                    <span>Яндекс.Карты</span>
+                  </a>
+                  <span class="text-white/25">•</span>
+                  <a href="https://2gis.ru/ekaterinburg/search/%D1%83%D0%BB.%20%D0%92%D0%B8%D0%BB%D1%8C%D0%B3%D0%B5%D0%BB%D1%8C%D0%BC%D0%B0%20%D0%B4%D0%B5%20%D0%93%D0%B5%D0%BD%D0%BD%D0%B8%D0%BD%D0%B0%2C%2039" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-brass-300 hover:text-brass-200 underline underline-offset-4 transition">
+                    <i data-lucide="compass" class="w-3.5 h-3.5"></i>
+                    <span>2ГИС</span>
+                  </a>
+                </div>
               </div>
               <button type="button" data-copy="620110, г. Екатеринбург, ул. Вильгельма де Геннина, д. 39, пом. 1" class="shrink-0 px-3 py-1.5 rounded-lg border border-white/15 hover:border-brass-400 text-xs text-gray-300 hover:text-white transition">Копировать</button>
             </div>
@@ -1450,7 +1547,7 @@
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
                   <label for="cfPhone" class="block text-xs font-semibold text-ink-700 mb-1.5">Телефон *</label>
-                  <input id="cfPhone" type="tel" required placeholder="+7 (___) ___-__-__" class="w-full px-3.5 py-2.5 rounded-lg border border-ink-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600" />
+                  <input id="cfPhone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="18" placeholder="+7 (___) ___-__-__" class="w-full px-3.5 py-2.5 rounded-lg border border-ink-200 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brand-600 focus:border-brand-600" />
                 </div>
                 <div>
                   <label for="cfTopic" class="block text-xs font-semibold text-ink-700 mb-1.5">Направление</label>
@@ -1473,7 +1570,7 @@
               <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
                 <label class="inline-flex items-start gap-2.5 text-[11px] text-ink-600 cursor-pointer select-none leading-snug max-w-md">
                   <input id="cfConsent" type="checkbox" required class="mt-0.5 w-4 h-4 rounded accent-brand-700 shrink-0" />
-                  <span>Согласен на обработку персональных данных в соответствии с 152-ФЗ для обратной связи по заявке.</span>
+                  <span>Согласен с <button type="button" data-open-privacy class="underline underline-offset-2 text-brand-700 hover:text-brand-800 font-medium">политикой обработки персональных данных</button> (152-ФЗ) для обратной связи по заявке.</span>
                 </label>
                 <button type="submit" class="shrink-0 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-brand-700 hover:bg-brand-800 text-white font-semibold text-sm transition">
                   <span>Отправить заявку</span>
@@ -1494,7 +1591,7 @@
   </section>
 
   <!-- FOOTER -->
-  <footer class="bg-ink-950 text-gray-400 border-t border-white/10">
+  <footer class="bg-ink-950 text-gray-400 border-t border-white/10 pb-[72px] lg:pb-0">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:pl-8 lg:pr-[204px] py-9 flex flex-col md:flex-row items-center justify-between gap-6">
       <div class="flex items-center gap-3">
         <svg class="w-8 h-8 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -1515,12 +1612,16 @@
         <a href="#partners" class="hover:text-white transition">Заказчики</a>
         <a href="#contacts" class="hover:text-white transition">Контакты</a>
       </div>
-      <div class="font-mono text-xs text-gray-500">© 2017–2026 ООО «АкадемЛифт» • ИНН 6658507016</div>
+      <div class="flex flex-col sm:flex-row items-center gap-2 sm:gap-3 font-mono text-xs text-gray-500">
+        <span>© 2017–2026 ООО «АкадемЛифт» • ИНН 6658507016</span>
+        <span class="hidden sm:inline text-white/20">•</span>
+        <button type="button" data-open-privacy class="font-sans text-gray-400 hover:text-white underline underline-offset-4 transition">Политика 152-ФЗ</button>
+      </div>
     </div>
   </footer>
 
   <!-- MOBILE FLOATING FLOOR INDICATOR (lg:hidden) -->
-  <div id="mobileFloorWrap" class="lg:hidden fixed bottom-4 left-4 z-40">
+  <div id="mobileFloorWrap" class="lg:hidden fixed bottom-[72px] left-3 z-40">
     <div id="mobileFloorMenu" class="hidden mb-2 w-48 rounded-xl bg-ink-950/95 backdrop-blur-md border border-white/15 shadow-2xl p-1.5 space-y-0.5 text-xs">
       <button type="button" data-mobile-floor="top" class="mob-floor-item w-full text-left px-3 py-2 rounded-lg text-gray-200 hover:bg-white/10 font-mono flex items-center justify-between"><span>01</span><span class="font-sans">Главная</span></button>
       <button type="button" data-mobile-floor="services" class="mob-floor-item w-full text-left px-3 py-2 rounded-lg text-gray-200 hover:bg-white/10 font-mono flex items-center justify-between"><span>02</span><span class="font-sans">Услуги</span></button>
@@ -1558,7 +1659,7 @@
         </div>
         <div>
           <label for="mfPhone" class="block text-xs font-semibold text-ink-700 mb-1">Телефон *</label>
-          <input id="mfPhone" type="tel" required placeholder="+7 (___) ___-__-__" class="w-full px-3.5 py-2.5 rounded-lg border border-ink-200 text-sm focus:outline-none focus:ring-2 focus:ring-brand-600" />
+          <input id="mfPhone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="18" placeholder="+7 (___) ___-__-__" class="w-full px-3.5 py-2.5 rounded-lg border border-ink-200 text-sm font-mono focus:outline-none focus:ring-2 focus:ring-brand-600" />
         </div>
         <div>
           <label for="mfDetails" class="block text-xs font-semibold text-ink-700 mb-1">Детали заявки</label>
@@ -1566,12 +1667,49 @@
         </div>
         <label class="inline-flex items-start gap-2.5 text-[11px] text-ink-600 cursor-pointer select-none leading-snug">
           <input id="mfConsent" type="checkbox" required class="mt-0.5 w-4 h-4 rounded accent-brand-700 shrink-0" />
-          <span>Согласен на обработку персональных данных в соответствии с 152-ФЗ для обратной связи по заявке.</span>
+          <span>Согласен с <button type="button" data-open-privacy class="underline underline-offset-2 text-brand-700 hover:text-brand-800 font-medium">политикой обработки персональных данных</button> (152-ФЗ) для обратной связи по заявке.</span>
         </label>
         <button type="submit" id="modalSubmitBtn" class="w-full py-3 rounded-lg bg-brand-700 hover:bg-brand-800 text-white font-semibold text-sm transition">
           Отправить заявку
         </button>
       </form>
+    </div>
+  </div>
+
+  <!-- MOBILE STICKY ACTION BAR (lg:hidden) -->
+  <div id="mobileStickyBar" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-ink-950/95 backdrop-blur-md border-t border-white/15 px-3 py-2.5 shadow-2xl" style="padding-bottom: max(0.625rem, env(safe-area-inset-bottom));">
+    <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+      <a href="tel:+73432271011" class="inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-white/10 hover:bg-white/15 border border-brass-400/50 text-white text-xs font-semibold transition">
+        <i data-lucide="phone-call" class="w-4 h-4 text-brass-300 shrink-0"></i>
+        <span>Позвонить 24/7</span>
+      </a>
+      <button type="button" id="mobileBarRequestBtn" class="inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg bg-brand-700 hover:bg-brand-600 text-white text-xs font-semibold transition">
+        <i data-lucide="clipboard-list" class="w-4 h-4 shrink-0"></i>
+        <span>Оставить заявку</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- PRIVACY POLICY MODAL (152-ФЗ) -->
+  <div id="privacyModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink-950/75 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="privacyModalTitle">
+    <div class="bg-white rounded-xl max-w-2xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-7 shadow-2xl relative border border-ink-200">
+      <button type="button" id="closePrivacyBtn" class="sticky top-0 float-right p-2 rounded-lg text-ink-500 hover:text-ink-900 hover:bg-ink-100 bg-white/90 transition" aria-label="Закрыть политику конфиденциальности">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-brand-50 text-brand-800 font-mono text-[11px] font-semibold mb-2">
+        152-ФЗ • Персональные данные
+      </div>
+      <h3 id="privacyModalTitle" class="text-xl font-extrabold text-ink-900 pr-10">Политика обработки персональных данных</h3>
+      <div class="mt-4 space-y-3 text-sm text-ink-700 leading-relaxed">
+        <p><strong>1. Оператор данных.</strong> ООО «АкадемЛифт» (ИНН 6658507016, КПП 667101001, ОГРН 1176658096394), адрес: 620110, г. Екатеринбург, ул. Вильгельма де Геннина, д. 39, пом. 1, электронная почта: <a href="mailto:akademlift@mail.ru" class="text-brand-700 underline underline-offset-2">akademlift@mail.ru</a>.</p>
+        <p><strong>2. Цели обработки.</strong> Персональные данные (имя, наименование организации, номер телефона, текст обращения) собираются исключительно для обратной связи, расчёта стоимости работ, приёма заявок на обслуживание и ремонт лифтового оборудования и заключения договоров.</p>
+        <p><strong>3. Правовые основания.</strong> Обработка осуществляется на основании Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» с добровольного согласия пользователя, подтверждаемого отметкой в форме заявки на сайте.</p>
+        <p><strong>4. Порядок хранения и защиты.</strong> Оператор не передаёт персональные данные третьим лицам, за исключением случаев, предусмотренных законодательством Российской Федерации, и принимает необходимые организационные и технические меры для их защиты от неправомерного доступа.</p>
+        <p><strong>5. Права субъекта данных.</strong> Вы вправе в любой момент запросить сведения об обработке своих данных, их уточнение или отзыв согласия на обработку, направив обращение на <a href="mailto:akademlift@mail.ru" class="text-brand-700 underline underline-offset-2">akademlift@mail.ru</a> либо по адресу офиса Оператора.</p>
+      </div>
+      <div class="mt-6 pt-4 border-t border-ink-200 flex justify-end">
+        <button type="button" id="confirmPrivacyBtn" class="px-5 py-2.5 rounded-lg bg-brand-700 hover:bg-brand-800 text-white font-semibold text-sm transition">Понятно</button>
+      </div>
     </div>
   </div>
 
@@ -2334,10 +2472,86 @@
         if (e.target.id === 'requestModal') closeModal();
       });
 
+      // --- RUSSIAN PHONE MASK (+7 (___) ___-__-__) ---
+      function formatRuPhone(value) {
+        let digits = value.replace(/\D/g, '');
+        if (!digits.length) return '';
+        if (digits[0] === '8' || digits[0] === '7') digits = digits.slice(1);
+        else if (digits[0] === '9' && digits.length <= 10) { /* keep as subscriber digits */ }
+        digits = digits.slice(0, 10);
+        let out = '+7';
+        if (digits.length > 0) out += ' (' + digits.slice(0, 3);
+        if (digits.length >= 3) out += ')';
+        if (digits.length > 3) out += ' ' + digits.slice(3, 6);
+        if (digits.length > 6) out += '-' + digits.slice(6, 8);
+        if (digits.length > 8) out += '-' + digits.slice(8, 10);
+        return out;
+      }
+
+      ['cfPhone', 'mfPhone'].forEach(id => {
+        const input = document.getElementById(id);
+        if (!input) return;
+        input.addEventListener('input', () => {
+          input.setCustomValidity('');
+          input.value = formatRuPhone(input.value);
+        });
+        input.addEventListener('focus', () => {
+          if (!input.value.trim()) input.value = '+7 (';
+        });
+        input.addEventListener('blur', () => {
+          if (input.value === '+7 (' || input.value === '+7') input.value = '';
+        });
+      });
+
+      // --- PRIVACY POLICY MODAL (152-ФЗ) ---
+      const privacyModal = document.getElementById('privacyModal');
+      function openPrivacyModal() {
+        if (!privacyModal) return;
+        privacyModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+      function closePrivacyModal() {
+        if (!privacyModal || privacyModal.classList.contains('hidden')) return;
+        privacyModal.classList.add('hidden');
+        const reqOpen = !document.getElementById('requestModal').classList.contains('hidden');
+        const lbOpen = !document.getElementById('lightboxModal').classList.contains('hidden');
+        if (!reqOpen && !lbOpen) document.body.style.overflow = '';
+      }
+      document.querySelectorAll('[data-open-privacy]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          openPrivacyModal();
+        });
+      });
+      document.getElementById('closePrivacyBtn')?.addEventListener('click', closePrivacyModal);
+      document.getElementById('confirmPrivacyBtn')?.addEventListener('click', closePrivacyModal);
+      privacyModal?.addEventListener('click', (e) => {
+        if (e.target === privacyModal) closePrivacyModal();
+      });
+
+      // --- MOBILE STICKY BAR ---
+      document.getElementById('mobileBarRequestBtn')?.addEventListener('click', () => {
+        openModal({
+          badge: 'Заявка с сайта',
+          title: 'Оставить заявку',
+          subtitle: 'Оставьте номер телефона — инженер ООО «АкадемЛифт» перезвонит и проконсультирует.',
+          details: '',
+          emergency: false,
+        });
+      });
+
       document.getElementById('modalForm').addEventListener('submit', (e) => {
         e.preventDefault();
         const name = document.getElementById('mfName').value.trim();
-        const phone = document.getElementById('mfPhone').value.trim();
+        const phoneInput = document.getElementById('mfPhone');
+        const phone = phoneInput.value.trim();
+        const phoneDigits = phone.replace(/\D/g, '');
+        if (phoneDigits.length < 11) {
+          phoneInput.setCustomValidity('Введите полный номер телефона: +7 (XXX) XXX-XX-XX');
+          phoneInput.reportValidity();
+          return;
+        }
         const details = document.getElementById('mfDetails').value.trim();
         if (!name || !phone) return;
 
@@ -2352,7 +2566,14 @@
       document.getElementById('contactForm').addEventListener('submit', (e) => {
         e.preventDefault();
         const name = document.getElementById('cfName').value.trim();
-        const phone = document.getElementById('cfPhone').value.trim();
+        const phoneInput = document.getElementById('cfPhone');
+        const phone = phoneInput.value.trim();
+        const phoneDigits = phone.replace(/\D/g, '');
+        if (phoneDigits.length < 11) {
+          phoneInput.setCustomValidity('Введите полный номер телефона: +7 (XXX) XXX-XX-XX');
+          phoneInput.reportValidity();
+          return;
+        }
         const topic = document.getElementById('cfTopic').value;
         if (!name || !phone) return;
 
@@ -2466,6 +2687,7 @@
 
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
+          closePrivacyModal();
           closeModal();
           closeLightbox();
           if (mechanicPopover) mechanicPopover.classList.add('hidden');
